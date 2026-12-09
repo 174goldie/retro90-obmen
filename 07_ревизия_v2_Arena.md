@@ -6,7 +6,7 @@
 2. **Голос:** немецкий акцент v1 = голос voice-09 (аудирован под немецкий Клартекс). Голос канала опознан акустическим отпечатком по исходной озвучке ролика 12 («Том», F0≈225 Гц) как voice-06; озвучка v2 записана им.
 3. **Субтитры:** плашки внизу по дому-стилю ролика 12 + надписи сцен сверху; тайминг плашек по фактической длительности реплик.
 
-## Пакет v2 (папка Drive «Для Арены и клода»)
+## Пакет v2 (Drive: «Для Арены и клода» → «Реклама 90-х» → «Живая антенна (10.12)», id 1tp_tfXyINrTwJEy5g4n05p-uCI1_Ll5p)
 - antenna_v2_40s_1080x1920.mp4 — https://drive.google.com/file/d/1PAgwevuqNdZYyrVnt-ElpGz_L3mLY3TY/view
 - cover_v2.png — https://drive.google.com/file/d/1tuma8ZaB-i0p703OKpiDBNPWHZsU6Zhj/view
 - YT_TEXTS_v2.md — https://drive.google.com/document/d/1mu6LAvFKUNmRTSId8s2AnSJhQhSvXIhu/edit
