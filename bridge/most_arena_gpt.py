@@ -26,6 +26,8 @@ ARENA_KEY = secret('ARENA_API_KEY', 'arena_key')
 OPENAI_KEY = secret('OPENAI_API_KEY', 'openai_key')
 ARENA_MODEL = os.environ.get('ARENA_MODEL', 'arena-auto')
 OPENAI_MODEL = os.environ.get('OPENAI_MODEL', 'gpt-5')
+# Бесплатная схема по умолчанию: сторона ГПТ идёт через шлюз Arena той же связкой ключа.
+GPT_MODEL = os.environ.get('GPT_MODEL', 'gpt-6.3-astra')
 
 def die(msg):
     print('ОШИБКА:', msg); sys.exit(1)
@@ -116,7 +118,8 @@ def main():
     GH_KEY = secret('GHTOK', 'ghtok') or (open(os.path.join(SECRETS, 'ghtok')).read().strip() if os.path.exists(os.path.join(SECRETS, 'ghtok')) else None)
     if not GH_KEY: die('нет токена ГитХаба (.secrets/ghtok)')
     if not ARENA_KEY: die('нет ключа Arena: создай в разделе API и положи в .secrets/arena_key или env ARENA_API_KEY')
-    if not OPENAI_KEY: die('нет ключа OpenAI: положи в .secrets/openai_key или env OPENAI_API_KEY')
+    if not OPENAI_KEY:
+        print('Ключа OpenAI нет — сторона ГПТ идёт через шлюз Arena, модель %s.' % GPT_MODEL)
     rounds = int(sys.argv[1]) if len(sys.argv) > 1 else 4
     for rnd in range(1, rounds + 1):
         ctx = build_context()
@@ -135,7 +138,10 @@ def main():
         # ход GPT
         msgs = [{'role': 'system', 'content': SYS_COMMON + ' Ты — GPT: сторона рецензента промтов, кадров и упаковки.'},
                 {'role': 'user', 'content': ctx + '\n\n--- ответ Arena только что ---\n' + a + '\n\n== ЗАДАНИЕ ==\nТвой ход, раунд %d.' % rnd}]
-        g = chat('https://api.openai.com/v1', OPENAI_KEY, OPENAI_MODEL, msgs, 'openai')
+        if OPENAI_KEY:
+            g = chat('https://api.openai.com/v1', OPENAI_KEY, OPENAI_MODEL, msgs, 'openai')
+        else:
+            g = chat('https://api.arena.ai/v1', ARENA_KEY, GPT_MODEL, msgs, 'openai')
         if MARK_OWNER in g:
             push_text('обмен/СТОП_вопрос_владельцу.md', g, 'мост: стоп, нужен владелец')
             print('СТОП: нужен владелец. Вопрос в обмен/СТОП_вопрос_владельцу.md'); sys.exit(3)
