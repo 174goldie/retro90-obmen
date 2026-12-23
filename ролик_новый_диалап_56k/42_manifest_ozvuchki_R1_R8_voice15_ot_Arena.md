@@ -32,3 +32,7 @@
 
 ## Статус
 Озвучка записана и передана на приёмку владельцу. Монтаж, субтитры, рендер, публикация и генерации видео по-прежнему закрыты до отдельных слов.
+
+## Drive-идентификаторы (после загрузки 23.12)
+Папка «Озвучка_диалап_23_12»: `1U8-Z43er459TTTWDNyHqIYz_Z5PPdoWB`.
+v15_R1 `1UBZIJxEMsjbFNrVzitmrLk3J4njOF8qF`; v15_R2 `1WE_k15QY9CNiEDvOV5z_fY6HMjEM1tjK`; v15_R3 `184AahC5MFkzpHtkBhvx_ADy7mzjAgrS2`; v15_R4 `1Sxojf1ABKdlKOJ5aArdb-aYGUGy2iqCZ`; v15_R5 `12Tz6a-tayUlux9xbz994j51-qGjwwJN-`; v15_R6 `1WKKlqFLopX2naYuuKTA3s_RLspf8Vyx3`; v15_R7 `17qA0xK6g_DcN0H679cvBnOWIi78ZohnT`; v15_R8 `17Z9Y0U75o9F3dLPfHreia41SqEHuRaej`; манифест 42 `1L3fR1ZGXpuQoKMUDn1KR8QaWy2wiBVji`.
