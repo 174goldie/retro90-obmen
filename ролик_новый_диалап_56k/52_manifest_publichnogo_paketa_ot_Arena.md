@@ -5,7 +5,7 @@
 ## Состав пакета
 | Элемент | Файл | SHA-256 / размер | Где |
 |---|---|---|---|
-| Мастер 45.00 s 1080x1920 24 fps | NE_BERI_TRUBKU_dialap56k_v2_45s.mp4 | `f72c694d…8156`, 18 354 150 B | воркспейс `rp_docs/диалап_56k/сборка/`; Drive `1XONW5I4HKTr8YcvSPf1HdnRfUqDDU4JK` |
+| Мастер 45.00 s 1080x1920 24 fps | NE_BERI_TRUBKU_dialap56k_v2_45s.mp4 | `f72c694dafa74f1cc04ff71942937d876f8651909071c081ee855a22b11d8156`, 18 354 150 B | воркспейс `rp_docs/диалап_56k/сборка/`; Drive `1XONW5I4HKTr8YcvSPf1HdnRfUqDDU4JK` |
 | Метаданные (названия A/B/C, описание с главами 0:00–0:43, теги, настройки, окна публикации) | META_publication_dialap56k.md | 4 167 B | `rp_docs/диалап_56k/публикация/`; Drive `1XfYaZZtXShbV3hWmuYiS-_JtXheDK6kW` |
 | Чек-лист загрузки для владельца | CHECKLIST_publication_dialap56k.md | 2 452 B | там же; Drive `1baWiHGE8OIsJ2etI71eixMe_CqTJmh9u` |
 | Тамбнейл A (модем и палец) | thumb_A_modem.jpg | `d91c8046461be7e9969a008879d0914d1c892cb6aac6e5cc02f7c885eee4b51c`, 101 731 B | там же; Drive `1J6HTxQKOBV42jWwi9NSq52uSqT9Vmf8X` |
