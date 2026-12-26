@@ -25,10 +25,12 @@ Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting:
 
 
 
+
 ```
 ### ПРОМТ 2/8 — Сцена 2: «Тридцатого» (СТАТИКА + наезд, ~5 с; R2; редактура с референсом принятого кадра 1 v5; замки ГПТ №110: мама только со спины — один пучок/фартук во всех кадрах, Мишка рот закрыт, ноль текста на банках)
 ```text
 Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting: watercolor washes on grainy paper, thin uneven ink line; warm muted palette of ochre, brick red, cream and dusty turquoise; post-Soviet apartment interior, late 1990s. No 3D, no gloss, no vector smoothness, no Pixar style; no words, letters, numbers, logos or watermarks anywhere in the frame. Style lock: exactly the handmade style of accepted frame 1 v5. Medium shot with depth in a post-Soviet kitchen, daytime of December 30: the mother seen only from behind at a simple wooden table, dark hair in a bun, home dress with an apron, her face never visible, both hands finishing covering a large enamel bowl with a blue rim filled with Olivier salad with transparent cling film, smoothing the film over the bowl. On the table beside the bowl a roll of transparent cling film and a few blank unlabeled jars. In the doorway in the background Mishka, 7 years old, round child's face, short messy dark-brown hair, dot eyes, rosy cheeks, mouth closed, oversized turquoise sweater with wide cream stripes, grey knee shorts, grey socks, hands hidden behind his back, watching the bowl. Paper snowflakes on the window at the frame edge, no Christmas tree yet, depth composition mother, bowl, boy in doorway. No text anywhere.
+
 
 
 
@@ -40,20 +42,23 @@ Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting:
 
 
 
+
 ```
 ### ПРОМТ 4/8 — Сцена 4: «Охрана холодильника» (КЛИП, ~5 с; R4; v3 — во весь кадр, ложки в кадре нет; v1 само-отклонён: ложка видна+взгляд от холодильника+второй табурет; v2 само-отклонён: белая рамка-поля)
 ```text
 Handmade 2D illustration filling the entire frame edge to edge, full-bleed, no border or margin. Vertical 9:16, dense textured painting: watercolor washes on grainy paper, thin uneven ink line; warm muted palette of ochre, brick red, cream and dusty turquoise darkened for night; post-Soviet kitchen, late 1990s. No 3D, no gloss, no vector smoothness; no words, letters, numbers, logos or watermarks. ONE single continuous scene, side-by-side in profile. Night, half-dark kitchen, dim warm light from under a door at the far edge. LEFT: a closed old Soviet single-door cream refrigerator (tall narrow cream-yellowed enamel, rounded corners, one flat door, long chrome side handle, no logo/display/modern features). RIGHT: opposite it Mishka (7, round face in profile, messy dark-brown hair, dot eye, rosy cheek, mouth closed, stern expression, turquoise sweater with wide cream stripes, grey knee shorts and socks) sits perfectly straight on ONE low wooden stool FACING LEFT toward the fridge, strict gaze on the fridge door. Front hand folded on his knee; other hand halfway slipped behind his back, empty fingers, nothing in hand. NO spoon anywhere in the frame, no second stool. Quiet guarding mood, full-bleed, no text.
 
 
+
 ```
-### ПРОМТ 5/8 — Сцена 5: «За секунду до преступления» (КЛИП, ~6 с; R5; v5 — точечная редактура v4 по ТЗ ГПТ №120: ложка у ближнего бортика, видимый треугольный отворот плёнки 2–3 см, ложка вне салата; v4 FAIL ГПТ №120; v1–v3 само-отклонены по хореографии рук)
+### ПРОМТ 5/8 — Сцена 5: «За секунду до преступления» (КЛИП, ~6 с; R5; v7 — цепочка редактур v4→v6→v7 по ТЗ ГПТ №120 и отзыву владельца 26.12 «ложка как будто обрезанная. пленка сама поднялась?»; v5 отклонена владельцем, v6 само-отклонена (вершина отворота над центром миски); ложка цельная без изменений, вершина отворота точно на кончике ложки у ближнего бортика)
 ```text
-Edit of accepted-content frame 5 v4 with ONE surgical change only: the spoon and the near edge of the cling film. Move the oval bowl of the tablespoon down and forward to the NEAR FRONT RIM of the enamel bowl, at the closest lower edge of the bowl ellipse facing the viewer, NOT over the center of the salad. The tip of the spoon lifts the near edge of the transparent cling film up by 2-3 centimeters: a clearly visible small triangular wavy flap of film raised at the front rim, Olivier salad visible directly under the lifted flap; the spoon touches only the lifted film edge and is NOT inside or touching the salad. Keep everything else identical: same open old Soviet single-door cream refrigerator, same enamel bowl with blue rim, same child's hand with turquoise cuff and cream stripe lower-center, same ONE mother's hand with brown sleeve gently covering the child's wrist lower-center, same jars/shelves, same handmade watercolor style, light and 9:16. One single continuous scene, no faces, no text anywhere. (Per GPT 120 TZ B1.)
+Edit chain v4 -> v6 -> v7, ONE change at the final step: reshape only the raised cling-film flap. Keep the whole tablespoon exactly unchanged (oval bowl against the front wall of the enamel bowl at the near front rim, handle continuous down to the child's fingers), keep the open old Soviet single-door cream refrigerator, the blue-rim enamel bowl in the center, the child's turquoise cuff with cream stripe in the lower-center, exactly ONE mother's hand with a brown sleeve from the top-left gently covering the child's wrist in the lower-center, the same jars and shelves, the same light, handmade watercolor style and 9:16 frame. Final change: the apex of the raised film flap is lowered and shifted to sit EXACTLY on the top tip of the spoon oval at the front rim, on the same vertical line as the spoon handle; the spoon tip visibly supports the film from underneath at the flap's highest point, the film is bent over the tip with a small contact shadow. The raised flap is small (about one quarter of the bowl width) at the front rim, not a tent over the salad center; Olivier salad is visible in the narrow gap under the lifted film at the front rim; the spoon stays outside the salad; the rest of the film lies flat. One single continuous scene, full-bleed, no faces, no text anywhere. (Per GPT 120 TZ plus owner correction 26.12: v5 rejected by owner - spoon looked truncated, film lifted by itself; v6 self-rejected - flap apex still over bowl center.)
 ```
 ### ПРОМТ 6/8 — Сцена 6: «Считал горошек» (СТАТИКА + наезд, ~5 с)
 ```text
 Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting: watercolor washes on grainy paper, thin uneven ink line; warm muted palette of ochre, brick red, cream and dusty turquoise; post-Soviet apartment interior, late 1990s. No 3D, no gloss, no vector smoothness, no Pixar style; no words, letters, numbers, logos or watermarks anywhere in the frame. Mishka, 7 years old, round child's face, short messy dark-brown hair, dot eyes, rosy cheeks, missing one upper front tooth visible only with an open mouth (mouth closed in this frame), oversized turquoise sweater with wide cream stripes, grey knee shorts, grey socks. Medium shot on the evening of December 31: Mishka sits at a simple table counting with one finger a few loose peas from Olivier salad arranged one by one on a small saucer, patient suffering face, mouth closed, gaze into the saucer. In the background on the same table, small in depth, the big enamel bowl still covered with cling film. On the wall at the frame edge a round wall clock with hands only, absolutely no numerals, letters or tick labels. Axis saucer to face for a slow push-in, no text anywhere.
+
 
 
 
@@ -68,10 +73,12 @@ Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting:
 
 
 
+
 ```
 ### ПРОМТ 8/8 — Сцена 8: «Одна ложка в году» (КЛИП, ~5 с; петля в кадр 1)
 ```text
 Handmade 2D illustration, vertical 9:16 portrait frame, dense textured painting: watercolor washes on grainy paper, thin uneven ink line; warm muted palette of ochre, brick red, cream and dusty turquoise; post-Soviet apartment interior, late 1990s. No 3D, no gloss, no vector smoothness, no Pixar style; no words, letters, numbers, logos or watermarks anywhere in the frame. Close-up on a large enamel bowl of Olivier salad now uncovered, small dice of potato, carrot, egg and peas clearly visible, the peeled transparent cling film folded back at one edge of the frame. A child's hand holding an ordinary tablespoon is already inside the salad, the spoon lifted halfway toward the viewer, turquoise sweater cuff with a wide cream stripe visible; this is the same composition as the first frame after midnight, made for a seamless loop back to it. No face in close-up, warm festive kitchen background softly blurred, no text anywhere.
+
 
 
 
